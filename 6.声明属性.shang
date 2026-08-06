@@ -1,0 +1,17 @@
+函数 进阶_属性测试()
+{
+    变量 静态1[静态]: 单浮点 = 3.14159 -- 只初始化一次
+    调试输出(静态1)
+
+    类型 TMsgBoxA = 函数[STDCALL](整数型,字符型*^,字符型*^,正整数型)^
+
+    变量 user32 = WinAPI.LoadLibraryA("USER32.DLL")
+    如果 user32 {
+        变量 pMsgBox = 类型<TMsgBoxA>(
+            WinAPI.GetProcAddress(user32, "MessageBoxA")
+        )
+        断言(pMsgBox)
+        pMsgBox(0, "Hello, World", "tips:", 0)
+        WinAPI.FreeLibrary(user32)
+    }
+}
