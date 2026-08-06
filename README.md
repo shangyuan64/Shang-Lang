@@ -69,6 +69,21 @@
 | `9.面向对象.shang` | 结构体方法、方法注入、RAII、继承与多态 |
 | `10.模块和包.shang` | 模块可见性与导入 |
 
+## VSCode 高亮扩展
+
+仓库内的 `Shang-Lang/` 目录是一个 VSCode 语言插件，提供语法高亮、注释快捷键（`--` 与 `--[[ ... ]]`）、括号补全和深色主题。
+
+安装方式二选一：
+
+1. 开发模式：用 VSCode 打开 `Shang-Lang/` 文件夹，按 `F5` 启动 Extension Development Host，打开任意 `.shang` 文件即可看到高亮。
+2. VSIX 打包：先安装 `@vscode/vsce`，再在 `Shang-Lang/` 目录下打包，最后从 VSCode 扩展面板安装 `.vsix`：
+
+```bash
+npm install -g @vscode/vsce
+cd Shang-Lang
+vsce package
+```
+
 ## 现状与路线
 
 - [x] 语言设计草案与示例文档

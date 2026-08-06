@@ -1,0 +1,19 @@
+{
+    "name": "ShangLang Theme",
+    "type": "dark",
+    "tokenColors": [
+        {
+            "scope": "punctuation.separator.comma.shanglang",
+            "settings": {
+                "foreground": "#FF6B6B",
+                "fontStyle": "bold"
+            }
+        },
+        {
+            "scope": "punctuation",
+            "settings": {
+                "foreground": "#FF6B6B"
+            }
+        }
+    ]
+}

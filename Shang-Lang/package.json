@@ -1,0 +1,42 @@
+{
+  "name": "shang-lang",
+  "displayName": "Shang-Lang",
+  "description": "Shang-Lang（殇语言）VSCode 插件：语法高亮、注释与括号补全",
+  "version": "0.0.2",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "shang-lang",
+        "aliases": [
+          "Shang-Lang",
+          "殇语言",
+          "shang-lang"
+        ],
+        "extensions": [
+          ".shang"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "shang-lang",
+        "scopeName": "source.shanglang",
+        "path": "./syntaxes/shang-lang.tmLanguage.json"
+      }
+    ],
+    "themes": [
+      {
+        "label": "ShangLang Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/shanglang-color-theme.json"
+      }
+    ]
+  }
+}

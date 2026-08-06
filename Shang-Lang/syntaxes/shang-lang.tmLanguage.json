@@ -1,0 +1,128 @@
+{
+	"scopeName": "source.shanglang",
+	"patterns": [
+		{
+			"name": "comment.block.shanglang",
+			"begin": "--\\s*\\[\\[",
+			"end": "\\]\\]"
+		},
+		{
+			"name": "comment.line.double-dash.shanglang",
+			"match": "--(?![\\s]*\\[\\[).*$"
+		},
+		{
+			"name": "string.quoted.bracket.shanglang",
+			"match": "\\[\\[[^\\[\\]]*\\]\\]"
+		},
+		{
+			"name": "string.quoted.double.shanglang",
+			"match": "\\$?\"[^\"]*\""
+		},
+		{
+			"name": "string.quoted.single.shanglang",
+			"match": "'[^']*'"
+		},
+		{
+			"name": "string.quoted.backtick.shanglang",
+			"match": "`[^`]*`"
+		},
+		{
+			"name": "keyword.preprocessor.shanglang",
+			"match": "\\{\\$[^}]*\\}"
+		},
+		{
+			"name": "constant.numeric.shanglang",
+			"match": "\\b[0-9]+(\\.[0-9]+)?\\b"
+		},
+		{
+			"name": "constant.language.shanglang",
+			"match": "\\b(真|假|空|虚)\\b"
+		},
+		{
+			"name": "meta.function.definition.shanglang",
+			"match": "(?:^|\\s)(函数)\\s+([a-zA-Z_\\u4e00-\\u9fa5][a-zA-Z0-9_\\u4e00-\\u9fa5]*)(?=\\s*[\\[\\({]|\\s*=>)",
+			"captures": {
+				"1": {
+					"name": "keyword.control.shanglang"
+				},
+				"2": {
+					"name": "entity.name.function.shanglang"
+				}
+			}
+		},
+		{
+			"name": "meta.function.definition.shanglang",
+			"match": "(?:^|\\s)(函数)\\s+([a-zA-Z_\\u4e00-\\u9fa5][a-zA-Z0-9_\\u4e00-\\u9fa5]*)\\s*\\.\\s*([a-zA-Z_\\u4e00-\\u9fa5][a-zA-Z0-9_\\u4e00-\\u9fa5]*)(?=\\s*\\()",
+			"captures": {
+				"1": {
+					"name": "keyword.control.shanglang"
+				},
+				"2": {
+					"name": "support.class.shanglang"
+				},
+				"3": {
+					"name": "entity.name.function.shanglang"
+				}
+			}
+		},
+		{
+			"name": "keyword.control.shanglang",
+			"match": "\\b(且|或|属性|在|不在|为|不为|导入|函数|构造|析构|变量|常量|结构|模块|枚举|集合|类型|赋值|操作|如果|判断|否则|循环|直到|跳到|遍历|跳出循环|到循环尾|返回)\\b"
+		},
+		{
+			"name": "storage.type.shanglang",
+			"match": "\\b(P整型|UP整型|整数型|正整数型|长整型|正长整型|短整型|字符型|字节型|双字型|四字型|八字型|逻辑型|三态型|单浮点|双浮点|字符串|字节集|数组|指针型|常指针型)\\b"
+		},
+		{
+			"name": "support.function.shanglang",
+			"match": "\\b(创建|初始化)\\b"
+		},
+		{
+			"name": "entity.other.attribute-name.shanglang",
+			"match": "\\b(覆写|导入|导出|公开|私有|保护|静态|动态|可选|引用|常引用|RTTI|STDCALL|CDECL|FASTCALL|MSX64CALL|THISCALL|REGISTER|CALLBACK|裸函数|汇编)\\b"
+		},
+		{
+			"name": "keyword.operator.shanglang",
+			"match": "[\\.\\+\\-\\*\\/=&\\|\\^~!<>:;#@?]+=?"
+		},
+		{
+			"name": "punctuation.separator.comma.shanglang",
+			"match": "[,，]"
+		},
+		{
+			"name": "punctuation.general.shanglang",
+			"match": "[.;:：!！?？\\[\\]{}()（）]"
+		},
+		{
+			"name": "meta.function.options.shanglang",
+			"begin": "\\[",
+			"end": "\\]",
+			"patterns": [
+				{
+					"name": "entity.other.attribute-name.shanglang",
+					"match": "\\b(覆写|导入|导出|公开|私有|保护|静态|动态|可选|引用|常引用|RTTI|STDCALL|CDECL|FASTCALL|MSX64CALL|THISCALL|REGISTER|CALLBACK|裸函数|汇编)\\b"
+				},
+				{
+					"name": "string.quoted.double.shanglang",
+					"match": "\\$?\"[^\"]*\""
+				},
+				{
+					"name": "constant.numeric.shanglang",
+					"match": "\\b[0-9]+\\b"
+				},
+				{
+					"name": "punctuation.separator.comma.shanglang",
+					"match": "[,，]"
+				}
+			]
+		},
+		{
+			"name": "entity.name.function.call.shanglang",
+			"match": "\\b([a-zA-Z_\\u4e00-\\u9fa5][a-zA-Z0-9_\\u4e00-\\u9fa5]*)(?=\\s*\\()"
+		},
+		{
+			"name": "entity.name.function.call.shanglang",
+			"match": "(?<=\\.)[a-zA-Z_\\u4e00-\\u9fa5][a-zA-Z0-9_\\u4e00-\\u9fa5]*(?=\\s*\\()"
+		}
+	]
+}
